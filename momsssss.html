@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Amal Zalim ❤️</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(-45deg, #ff9a9e, #fad0c4, #ffdde1, #fccb90);
+  background-size: 400% 400%;
+  animation: gradientBG 10s ease infinite;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+@keyframes gradientBG {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
+
+.card {
+  backdrop-filter: blur(15px);
+  background: rgba(255,255,255,0.2);
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  color: #fff;
+  width: 90%;
+  max-width: 600px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+}
+
+h1 {
+  font-size: 2.5em;
+}
+
+p {
+  font-size: 1.2em;
+  line-height: 1.6;
+}
+
+button {
+  margin-top: 20px;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 30px;
+  background: white;
+  color: #ff6f91;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.1);
+  background: #fff0f5;
+}
+
+#message {
+  margin-top: 20px;
+  font-size: 1.3em;
+  opacity: 0;
+  transition: opacity 1s;
+}
+
+/* Floating hearts */
+.heart {
+  position: absolute;
+  color: #fff;
+  animation: float 6s linear infinite;
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(100vh) scale(0.5);
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-10vh) scale(1.2);
+    opacity: 0;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+  <h1>💖 Amal Zalim 💖</h1>
+
+  <p>
+    Dear Mom,<br><br>
+    You are the light of my life, my strength, and my happiness.<br>
+    Every day, I am grateful to have you.<br><br>
+    I love you more than words can ever express ❤️
+  </p>
+
+  <button onclick="showMessage()">Open My Heart 💌</button>
+
+  <div id="message"></div>
+</div>
+
+<script>
+function showMessage() {
+  const msg = document.getElementById("message");
+  msg.innerHTML = "Amal Zalim, you are my hero, my guide, and my forever love ❤️";
+  msg.style.opacity = 1;
+}
+
+/* create floating hearts */
+function createHeart() {
+  const heart = document.createElement("div");
+  heart.classList.add("heart");
+  heart.innerHTML = "❤️";
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = Math.random() * 20 + 20 + "px";
+  document.body.appendChild(heart);
+
+  setTimeout(() => {
+    heart.remove();
+  }, 6000);
+}
+
+setInterval(createHeart, 400);
+</script>
+
+</body>
+</html>
